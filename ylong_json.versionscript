@@ -76,17 +76,10 @@
     _RNvMs1_NtCs*_10ylong_json12deserializerINtB5_12DeserializerNtNtNtB7_6reader12slice_reader11SliceReaderE14new_from_slice;
     _RNvNtCs*_10ylong_json6consts6ESCAPE;
     _RNvNtCs*_10ylong_json7encoder19encode_string_inner;
-    _RNvNtNtCs*_10serde_core2de5impls14OSSTR_VARIANTS;
-    _RNvNvNvXsw_NtNtCs*_10serde_core2de5implsNtNtCs*_4core4time8DurationNtBb_11Deserialize11deserialize14check_overflow13NANOS_PER_SEC;
-    _RNvNvNvXsx_NtNtCs*_10serde_core2de5implsNtNtCs*_3std4time10SystemTimeNtBb_11Deserialize11deserialize14check_overflow13NANOS_PER_SEC;
-    _RNvNvXsm_NtNtCs*_10serde_core2de5implsNtNtNtCs*_4core3net7ip_addr6IpAddrNtB9_11Deserialize11deserialize8VARIANTS;
-    _RNvNvXsn_NtNtCs*_10serde_core2de5implsNtNtNtCs*_4core3net11socket_addr10SocketAddrNtB9_11Deserialize11deserialize8VARIANTS;
-    _RNvXNtCs*_10serde_core2deNtB2_10UnexpectedNtNtCs*_4core3fmt7Display3fmt;
     _RNvXNtCs*_10ylong_json5valueNtB2_9JsonValueNtNtCs*_4core3fmt7Display3fmt;
     _RNvXNtNtCs*_10ylong_json5value5indexjNtB2_5Index10index_into;
     _RNvXNtNtCs*_10ylong_json5value5indexjNtB2_5Index12index_remove;
     _RNvXNtNtCs*_10ylong_json5value5indexjNtB2_5Index14index_into_mut;
-    _RNvXNvXs13_NtNtCs*_10serde_core2de5implsmNtBb_11Deserialize11deserializeNtB2_16PrimitiveVisitorNtBb_7Visitor9expecting;
     _RNvXs0_NtCs*_10ylong_json5errorNtB5_5ErrorNtNtCs*_4core3fmt5Debug3fmt;
     _RNvXs0_NtNtCs*_10ylong_json5value5indexNtNtCs*_5alloc6string6StringNtB5_5Index10index_into;
     _RNvXs0_NtNtCs*_10ylong_json5value5indexNtNtCs*_5alloc6string6StringNtB5_5Index12index_remove;
@@ -94,7 +87,6 @@
     _RNvXs0_NtNtCs*_10ylong_json5value6numberNtB5_6NumberNtNtCs*_4core3fmt7Display3fmt;
     _RNvXs0_NtNtNtCs*_10ylong_json5value5array3vecNtB5_5ArrayNtNtCs*_4core3fmt7Display3fmt;
     _RNvXs0_NtNtNtCs*_10ylong_json5value6object5btreeNtB5_6ObjectNtNtCs*_4core3fmt5Debug3fmt;
-    _RNvXs1_NtCs*_10serde_core2deDNtB5_8ExpectedEL_NtNtCs*_4core3fmt7Display3fmt;
     _RNvXs1_NtCs*_10ylong_json5errorNtB5_5ErrorNtNtCs*_4core3fmt7Display3fmt;
     _RNvXs1_NtCs*_10ylong_json5valueNtB5_9JsonValueNtNtNtCs*_4core3str6traits7FromStr8from_str;
     _RNvXs1_NtNtCs*_10ylong_json5value6numberNtB5_6NumberNtNtCs*_4core3fmt5Debug3fmt;
@@ -150,7 +142,6 @@
     _RNvXsr_NtCs*_10ylong_json5valueNtB5_9JsonValueINtNtCs*_4core7convert4FromfE4from;
     _RNvXss_NtCs*_10ylong_json5valueNtB5_9JsonValueINtNtCs*_4core7convert4FromdE4from;
     rust_metadata_ylong_json_*;
-    rust_metadata_ylong_json_580041b0a8a88bd2;
   local:
     *;
 };
